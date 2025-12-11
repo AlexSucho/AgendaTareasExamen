@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Agenda de Tareas</string>
+    <string name="add_task">Agregar Tarea</string>
+    <string name="edit_task">Editar Tarea</string>
+    <string name="title_hint">Título de la tarea</string>
+    <string name="description_hint">Descripción</string>
+    <string name="capture_image">Capturar Evidencia</string>
+    <string name="save_task">Guardar Tarea</string>
+    <string name="sync_all">Sincronizar Todo</string>
+    <string name="view_logs">Ver Logs</string>
+    <string name="clear_logs">Limpiar Logs</string>
+    <string name="delete_task">Eliminar</string>
+    <string name="sync_task">Sincronizar</string>
+</resources>
